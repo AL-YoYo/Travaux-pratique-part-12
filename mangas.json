@@ -1,0 +1,385 @@
+{
+  "data": [
+    {
+      "mal_id": 2,
+      "title": "Berserk",
+      "original_title": "ベルセルク",
+      "alternative_titles": ["Berserk: The Prototype"],
+      "author": "Kentaro Miura",
+      "release_date": "1989-08-25",
+      "status": "Publishing",
+      "genres": ["Dark Fantasy", "Action", "Seinen"],
+      "chapters": null,
+      "score": 9.47,
+      "synopsis": "Guts, un ancien mercenaire solitaire, parcourt un monde medieval sombre et impitoyable marque par sa marque du sacrifice.",
+      "media": {
+        "cover": "assets/images/berserk.jpg",
+        "trailer": "https://www.youtube.com/watch?v=IXL5r3n862Um",
+        "audio": {
+          "file": "assets/audio/berserk.ogg",
+          "enabled": true,
+          "volume": 70
+        }
+      },
+      "characters": [
+        {
+          "id": 422,
+          "name": "Guts",
+          "age": 24,
+          "height": 204.0,
+          "role": "Main",
+          "description": "Ancien commandant de la troupe des Faucons, surnomme le Guerrier Noir.",
+          "abilities": ["Maitrise de la Dragonslayer", "Force surhumaine", "Armure du Berserker"],
+          "image": "assets/images/guts.jpg"
+        },
+        {
+          "id": 423,
+          "name": "Griffith",
+          "age": null,
+          "height": null,
+          "role": "Main",
+          "description": "Chef charismatique et ambitieux de la Troupe du Faucon.",
+          "abilities": ["Escrime", "Strategie militaire"],
+          "image": "assets/images/griffith.jpg"
+        },
+        {
+          "id": 424,
+          "name": "Casca",
+          "age": 24,
+          "height": 165.0,
+          "role": "Main",
+          "description": "Seule femme commandante de la Troupe du Faucon, fine epeiste.",
+          "abilities": ["Combat a l'epee", "Agilite"],
+          "image": "assets/images/caska.jpg"
+        }
+      ]
+    },
+    {
+      "mal_id": 1706,
+      "title": "JoJo Part 7: Steel Ball Run",
+      "original_title": "スティール・ボール・ラン",
+      "alternative_titles": ["Steel Ball Run"],
+      "author": "Hirohiko Araki",
+      "release_date": "2004-01-19",
+      "status": "Finished",
+      "genres": ["Seinen", "Action", "Aventure"],
+      "chapters": 96,
+      "score": 9.32,
+      "synopsis": "En 1890, une course hippique transcontinentale a travers les Etats-Unis cache une quete autour des reliques saintes.",
+      "media": {
+        "cover": "assets/images/sbr.jpg",
+        "trailer": "https://www.youtube.com/watch?v=b51C8AbRDGU",
+        "audio": {
+          "file": "assets/audio/sbr.ogg",
+          "enabled": true,
+          "volume": 80
+        }
+      },
+      "characters": [
+        {
+          "id": 2158,
+          "name": "Johnny Joestar",
+          "age": 19,
+          "height": null,
+          "role": "Main",
+          "description": "Ancien jockey prodige paraplegique participant a la Steel Ball Run.",
+          "abilities": ["Stand Tusk", "Rotation"],
+          "image": ""
+        },
+        {
+          "id": 2159,
+          "name": "Gyro Zeppeli",
+          "age": 24,
+          "height": null,
+          "role": "Main",
+          "description": "Executeur venu du royaume de Naples maitrisant l'art de la Rotation.",
+          "abilities": ["Boules d'acier", "Rotation d'or", "Stand Ball Breaker"],
+          "image": ""
+        }
+      ]
+    },
+    {
+      "mal_id": 656,
+      "title": "Vagabond",
+      "original_title": "バガボンド",
+      "alternative_titles": [],
+      "author": "Takehiko Inoue",
+      "release_date": "1998-09-03",
+      "status": "On Hiatus",
+      "genres": ["Seinen", "Historique", "Action"],
+      "chapters": 327,
+      "score": 9.26,
+      "synopsis": "Le parcours initiatique de Shinmen Takezo, devenu le legendaire sabreur Miyamoto Musashi dans le Japon du XVIIe siecle.",
+      "media": {
+        "cover": "assets/images/vagabond.jpg",
+        "trailer": "https://youtube.com",
+        "audio": {
+          "file": "assets/audio/vagabond.ogg",
+          "enabled": true,
+          "volume": 75
+        }
+      },
+      "characters": [
+        {
+          "id": 310,
+          "name": "Musashi Miyamoto",
+          "age": 21,
+          "height": 180.0,
+          "role": "Main",
+          "description": "Epeiste errant cherchant a devenir invincible sous les cieux.",
+          "abilities": ["Style a deux sabres (Niten Ichi-ryu)", "Instinct de survie"],
+          "image": ""
+        },
+        {
+          "id": 311,
+          "name": "Kojiro Sasaki",
+          "age": null,
+          "height": null,
+          "role": "Main",
+          "description": "Sabreur sourd d'une grace et d'une precision redoutables.",
+          "abilities": ["Maitrise du nodachi", "Hirondelle volante"],
+          "image": ""
+        }
+      ]
+    },
+    {
+      "mal_id": 13,
+      "title": "One Piece",
+      "original_title": "ワンピース",
+      "alternative_titles": [],
+      "author": "Eiichiro Oda",
+      "release_date": "1997-07-22",
+      "status": "Publishing",
+      "genres": ["Shonen", "Aventure", "Action"],
+      "chapters": null,
+      "score": 9.22,
+      "synopsis": "Monkey D. Luffy et son equipage parcourent Grand Line a la recherche du tresor ultime pour devenir le Roi des Pirates.",
+      "media": {
+        "cover": "assets/images/one_piece.jpg",
+        "trailer": "https://youtube.com",
+        "audio": {
+          "file": "assets/audio/one_piece.ogg",
+          "enabled": true,
+          "volume": 85
+        }
+      },
+      "characters": [
+        {
+          "id": 40,
+          "name": "Monkey D. Luffy",
+          "age": 19,
+          "height": 174.0,
+          "role": "Main",
+          "description": "Capitaine de l'equipage du Chapeau de Paille ayant mange un fruit du demon.",
+          "abilities": ["Corps elastique", "Haki des Rois", "Gear 5"],
+          "image": ""
+        },
+        {
+          "id": 62,
+          "name": "Roronoa Zoro",
+          "age": 21,
+          "height": 181.0,
+          "role": "Main",
+          "description": "Bretteur de l'equipage visant le titre de meilleur sabreur au monde.",
+          "abilities": ["Style a trois sabres (Santoryu)", "Haki de l'Armement"],
+          "image": ""
+        }
+      ]
+    },
+    {
+      "mal_id": 1,
+      "title": "Monster",
+      "original_title": "モンスター",
+      "alternative_titles": [],
+      "author": "Naoki Urasawa",
+      "release_date": "1994-12-05",
+      "status": "Finished",
+      "genres": ["Thriller", "Seinen", "Mystere"],
+      "chapters": 162,
+      "score": 9.15,
+      "synopsis": "Le docteur Kenzo Tenma sauve la vie d'un jeune garcon qui se revele des annees plus tard etre un tueur en serie manipulateur.",
+      "media": {
+        "cover": "assets/images/monster.jpg",
+        "trailer": "https://youtube.com",
+        "audio": {
+          "file": "assets/audio/monster.ogg",
+          "enabled": true,
+          "volume": 65
+        }
+      },
+      "characters": [
+        {
+          "id": 718,
+          "name": "Kenzo Tenma",
+          "age": 37,
+          "height": null,
+          "role": "Main",
+          "description": "Neurochirurgien japonais brillant travaillant en Allemagne.",
+          "abilities": ["Chirurgie de precision", "Investigation"],
+          "image": ""
+        },
+        {
+          "id": 719,
+          "name": "Johan Liebert",
+          "age": 20,
+          "height": null,
+          "role": "Main",
+          "description": "Jeune homme enigmatique doté d'une intelligence hors norme.",
+          "abilities": ["Manipulation psychologique", "Charisme"],
+          "image": ""
+        }
+      ]
+    },
+    {
+      "mal_id": 51,
+      "title": "Slam Dunk",
+      "author": "Takehiko Inoue",
+      "status": "Finished",
+      "genres": ["Sport", "Shonen"],
+      "chapters": 276,
+      "score": 9.08,
+      "media": {
+        "cover": "assets/images/slam_dunk.jpg",
+        "trailer": "https://youtube.com",
+        "audio": {"file": "", "enabled": false, "volume": 100}
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 642,
+      "title": "Vinland Saga",
+      "author": "Makoto Yukimura",
+      "status": "Publishing",
+      "genres": ["Seinen", "Historique", "Action"],
+      "chapters": null,
+      "score": 9.06,
+      "media": {
+        "cover": "assets/images/vinland_saga.jpg",
+        "trailer": "https://youtube.com",
+        "audio": {"file": "", "enabled": false, "volume": 100}
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 25,
+      "title": "Fullmetal Alchemist",
+      "author": "Hiromu Arakawa",
+      "status": "Finished",
+      "genres": ["Shonen", "Aventure", "Fantastique"],
+      "chapters": 116,
+      "score": 9.03,
+      "media": {
+        "cover": "assets/images/fma.jpg",
+        "trailer": "https://youtube.com",
+        "audio": {"file": "", "enabled": false, "volume": 100}
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 4632,
+      "title": "Oyasumi Punpun",
+      "author": "Inio Asano",
+      "status": "Finished",
+      "genres": ["Drame", "Seinen"],
+      "chapters": 147,
+      "score": 9.01,
+      "media": {
+        "cover": "assets/images/punpun.jpg",
+        "trailer": "https://youtube.com",
+        "audio": {"file": "", "enabled": false, "volume": 100}
+      },
+      "characters": []
+    },
+    {
+      "mal_id": 70345,
+      "title": "Grand Blue",
+      "author": "Kenji Inoue",
+      "status": "Publishing",
+      "genres": ["Comedie", "Seinen"],
+      "chapters": null,
+      "score": 9.03,
+      "media": {
+        "cover": "assets/images/grand_blue.jpg",
+        "trailer": "https://youtube.com",
+	"audio": {"file": "", "enabled": false, "volume": 100}
+	},
+"characters": []
+},
+{
+"mal_id": 16765,
+"title": "Kingdom",
+"author": "Yasuhisa Hara",
+"status": "Publishing",
+"genres": ["Historique", "Seinen", "Action"],
+"chapters": null,
+"score": 9.00,
+"media": {
+"cover": "assets/images/kingdom.jpg",
+"trailer": "youtube.com",
+"audio": {"file": "", "enabled": false, "volume": 100}
+},
+"characters": []
+},
+{
+"mal_id": 3,
+"title": "20th Century Boys",
+"author": "Naoki Urasawa",
+"status": "Finished",
+"genres": ["Thriller", "Science-Fiction"],
+"chapters": 249,
+"score": 8.95,
+"media": {
+"cover": "assets/images/20th_century_boys.jpg",
+"trailer": "youtube.com",
+"audio": {"file": "", "enabled": false, "volume": 100}
+},
+"characters": []
+},
+{
+"mal_id": 336,
+"title": "GTO: Great Teacher Onizuka",
+"author": "Tooru Fujisawa",
+"status": "Finished",
+"genres": ["Comedie", "Shonen"],
+"chapters": 208,
+"score": 8.88,
+"media": {
+"cover": "assets/images/gto.jpg",
+"trailer": "youtube.com",
+"audio": {"file": "", "enabled": false, "volume": 100}
+},
+"characters": []
+},
+{
+"mal_id": 657,
+"title": "Real",
+"author": "Takehiko Inoue",
+"status": "Publishing",
+"genres": ["Sport", "Drame"],
+"chapters": null,
+"score": 8.96,
+"media": {
+"cover": "assets/images/real.jpg",
+"trailer": "youtube.com",
+"audio": {"file": "", "enabled": false, "volume": 100}
+},
+"characters": []
+},
+{
+"mal_id": 1224,
+"title": "3-gatsu no Lion",
+"author": "Chica Umino",
+"status": "Publishing",
+"genres": ["Drame", "Tranche de vie"],
+"chapters": null,
+"score": 8.92,
+"media": {
+"cover": "assets/images/3gatsu.jpg",
+"trailer": "youtube.com",
+"audio": {"file": "", "enabled": false, "volume": 100}
+},
+"characters": []
+}
+]
+}
+	

@@ -1,0 +1,3 @@
+C:/Users/HP/Desktop/Manga Managing 12/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/MangaManager.dir
+C:/Users/HP/Desktop/Manga Managing 12/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/edit_cache.dir
+C:/Users/HP/Desktop/Manga Managing 12/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/rebuild_cache.dir

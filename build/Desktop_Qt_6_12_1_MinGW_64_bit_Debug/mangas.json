@@ -1,0 +1,557 @@
+{
+  "data": [
+    {
+      "alternative_titles": [
+        "Berserk: The Prototype"
+      ],
+      "author": "Kentaro Miura",
+      "chapters": null,
+      "characters": [
+        {
+          "abilities": [
+            "Maitrise de la Dragonslayer",
+            "Force surhumaine",
+            "Armure du Berserker"
+          ],
+          "age": 24,
+          "description": "Ancien commandant de la troupe des Faucons, surnomme le Guerrier Noir.",
+          "height": 204.0,
+          "id": 422,
+          "image": "assets/images/guts.jpg",
+          "name": "Guts",
+          "role": "Main"
+        },
+        {
+          "abilities": [
+            "Escrime",
+            "Strategie militaire"
+          ],
+          "age": null,
+          "description": "Chef charismatique et ambitieux de la Troupe du Faucon.",
+          "height": null,
+          "id": 423,
+          "image": "assets/images/griffith.jpg",
+          "name": "Griffith",
+          "role": "Main"
+        },
+        {
+          "abilities": [
+            "Combat a l'epee",
+            "Agilite"
+          ],
+          "age": 24,
+          "description": "Seule femme commandante de la Troupe du Faucon, fine epeiste.",
+          "height": 165.0,
+          "id": 424,
+          "image": "assets/images/caska.jpg",
+          "name": "Casca",
+          "role": "Main"
+        }
+      ],
+      "genres": [
+        "Dark Fantasy",
+        "Action",
+        "Seinen"
+      ],
+      "mal_id": 2,
+      "media": {
+        "audio": {
+          "enabled": true,
+          "file": "assets/audio/berserk.ogg",
+          "volume": 70
+        },
+        "cover": "assets/images/berserk.jpg",
+        "trailer": "https://www.youtube.com/watch?v=IXL5r3n862Um"
+      },
+      "original_title": "ベルセルク",
+      "release_date": "1989-08-25",
+      "score": 9.47,
+      "status": "Publishing",
+      "synopsis": "Guts, un ancien mercenaire solitaire, parcourt un monde medieval sombre et impitoyable marque par sa marque du sacrifice.",
+      "title": "Berserk"
+    },
+    {
+      "alternative_titles": [
+        "Steel Ball Run"
+      ],
+      "author": "Hirohiko Araki",
+      "chapters": 96,
+      "characters": [
+        {
+          "abilities": [
+            "Stand Tusk",
+            "Rotation"
+          ],
+          "age": 19,
+          "description": "Ancien jockey prodige paraplegique participant a la Steel Ball Run.",
+          "height": null,
+          "id": 2158,
+          "image": "",
+          "name": "Johnny Joestar",
+          "role": "Main"
+        },
+        {
+          "abilities": [
+            "Boules d'acier",
+            "Rotation d'or",
+            "Stand Ball Breaker"
+          ],
+          "age": 24,
+          "description": "Executeur venu du royaume de Naples maitrisant l'art de la Rotation.",
+          "height": null,
+          "id": 2159,
+          "image": "",
+          "name": "Gyro Zeppeli",
+          "role": "Main"
+        }
+      ],
+      "genres": [
+        "Seinen",
+        "Action",
+        "Aventure"
+      ],
+      "mal_id": 1706,
+      "media": {
+        "audio": {
+          "enabled": true,
+          "file": "assets/audio/sbr.ogg",
+          "volume": 80
+        },
+        "cover": "assets/images/sbr.jpg",
+        "trailer": "https://www.youtube.com/watch?v=b51C8AbRDGU"
+      },
+      "original_title": "スティール・ボール・ラン",
+      "release_date": "2004-01-19",
+      "score": 9.32,
+      "status": "Finished",
+      "synopsis": "En 1890, une course hippique transcontinentale a travers les Etats-Unis cache une quete autour des reliques saintes.",
+      "title": "JoJo Part 7: Steel Ball Run"
+    },
+    {
+      "author": "Takehiko Inoue",
+      "chapters": 327,
+      "characters": [
+        {
+          "abilities": [
+            "Style a deux sabres (Niten Ichi-ryu)",
+            "Instinct de survie"
+          ],
+          "age": 21,
+          "description": "Epeiste errant cherchant a devenir invincible sous les cieux.",
+          "height": 180.0,
+          "id": 310,
+          "image": "",
+          "name": "Musashi Miyamoto",
+          "role": "Main"
+        },
+        {
+          "abilities": [
+            "Maitrise du nodachi",
+            "Hirondelle volante"
+          ],
+          "age": null,
+          "description": "Sabreur sourd d'une grace et d'une precision redoutables.",
+          "height": null,
+          "id": 311,
+          "image": "",
+          "name": "Kojiro Sasaki",
+          "role": "Main"
+        }
+      ],
+      "genres": [
+        "Seinen",
+        "Historique",
+        "Action"
+      ],
+      "mal_id": 656,
+      "media": {
+        "audio": {
+          "enabled": true,
+          "file": "assets/audio/vagabond.ogg",
+          "volume": 75
+        },
+        "cover": "assets/images/vagabond.jpg",
+        "trailer": "https://youtube.com"
+      },
+      "original_title": "バガボンド",
+      "release_date": "1998-09-03",
+      "score": 9.26,
+      "status": "On Hiatus",
+      "synopsis": "Le parcours initiatique de Shinmen Takezo, devenu le legendaire sabreur Miyamoto Musashi dans le Japon du XVIIe siecle.",
+      "title": "Vagabond"
+    },
+    {
+      "author": "Eiichiro Oda",
+      "chapters": null,
+      "characters": [
+        {
+          "abilities": [
+            "Corps elastique",
+            "Haki des Rois",
+            "Gear 5"
+          ],
+          "age": 19,
+          "description": "Capitaine de l'equipage du Chapeau de Paille ayant mange un fruit du demon.",
+          "height": 174.0,
+          "id": 40,
+          "image": "",
+          "name": "Monkey D. Luffy",
+          "role": "Main"
+        },
+        {
+          "abilities": [
+            "Style a trois sabres (Santoryu)",
+            "Haki de l'Armement"
+          ],
+          "age": 21,
+          "description": "Bretteur de l'equipage visant le titre de meilleur sabreur au monde.",
+          "height": 181.0,
+          "id": 62,
+          "image": "",
+          "name": "Roronoa Zoro",
+          "role": "Main"
+        }
+      ],
+      "genres": [
+        "Shonen",
+        "Aventure",
+        "Action"
+      ],
+      "mal_id": 13,
+      "media": {
+        "audio": {
+          "enabled": true,
+          "file": "assets/audio/one_piece.ogg",
+          "volume": 85
+        },
+        "cover": "assets/images/one_piece.jpg",
+        "trailer": "https://youtube.com"
+      },
+      "original_title": "ワンピース",
+      "release_date": "1997-07-22",
+      "score": 9.22,
+      "status": "Publishing",
+      "synopsis": "Monkey D. Luffy et son equipage parcourent Grand Line a la recherche du tresor ultime pour devenir le Roi des Pirates.",
+      "title": "One Piece"
+    },
+    {
+      "author": "Naoki Urasawa",
+      "chapters": 162,
+      "characters": [
+        {
+          "abilities": [
+            "Chirurgie de precision",
+            "Investigation"
+          ],
+          "age": 37,
+          "description": "Neurochirurgien japonais brillant travaillant en Allemagne.",
+          "height": null,
+          "id": 718,
+          "image": "",
+          "name": "Kenzo Tenma",
+          "role": "Main"
+        },
+        {
+          "abilities": [
+            "Manipulation psychologique",
+            "Charisme"
+          ],
+          "age": 20,
+          "description": "Jeune homme enigmatique doté d'une intelligence hors norme.",
+          "height": null,
+          "id": 719,
+          "image": "",
+          "name": "Johan Liebert",
+          "role": "Main"
+        }
+      ],
+      "genres": [
+        "Thriller",
+        "Seinen",
+        "Mystere"
+      ],
+      "mal_id": 1,
+      "media": {
+        "audio": {
+          "enabled": true,
+          "file": "assets/audio/monster.ogg",
+          "volume": 65
+        },
+        "cover": "assets/images/monster.jpg",
+        "trailer": "https://youtube.com"
+      },
+      "original_title": "モンスター",
+      "release_date": "1994-12-05",
+      "score": 9.15,
+      "status": "Finished",
+      "synopsis": "Le docteur Kenzo Tenma sauve la vie d'un jeune garcon qui se revele des annees plus tard etre un tueur en serie manipulateur.",
+      "title": "Monster"
+    },
+    {
+      "author": "Takehiko Inoue",
+      "chapters": 276,
+      "characters": [],
+      "genres": [
+        "Sport",
+        "Shonen"
+      ],
+      "mal_id": 51,
+      "media": {
+        "audio": {
+          "enabled": false,
+          "file": "",
+          "volume": 100
+        },
+        "cover": "assets/images/slam_dunk.jpg",
+        "trailer": "https://youtube.com"
+      },
+      "release_date": "Inconnue",
+      "score": 9.08,
+      "status": "Finished",
+      "synopsis": "Aucun synopsis disponible.",
+      "title": "Slam Dunk"
+    },
+    {
+      "author": "Makoto Yukimura",
+      "chapters": null,
+      "characters": [],
+      "genres": [
+        "Seinen",
+        "Historique",
+        "Action"
+      ],
+      "mal_id": 642,
+      "media": {
+        "audio": {
+          "enabled": false,
+          "file": "",
+          "volume": 100
+        },
+        "cover": "assets/images/vinland_saga.jpg",
+        "trailer": "https://youtube.com"
+      },
+      "release_date": "Inconnue",
+      "score": 9.06,
+      "status": "Publishing",
+      "synopsis": "Aucun synopsis disponible.",
+      "title": "Vinland Saga"
+    },
+    {
+      "author": "Hiromu Arakawa",
+      "chapters": 116,
+      "characters": [],
+      "genres": [
+        "Shonen",
+        "Aventure",
+        "Fantastique"
+      ],
+      "mal_id": 25,
+      "media": {
+        "audio": {
+          "enabled": false,
+          "file": "",
+          "volume": 100
+        },
+        "cover": "assets/images/fma.jpg",
+        "trailer": "https://youtube.com"
+      },
+      "release_date": "Inconnue",
+      "score": 9.03,
+      "status": "Finished",
+      "synopsis": "Aucun synopsis disponible.",
+      "title": "Fullmetal Alchemist"
+    },
+    {
+      "author": "Inio Asano",
+      "chapters": 147,
+      "characters": [],
+      "genres": [
+        "Drame",
+        "Seinen"
+      ],
+      "mal_id": 4632,
+      "media": {
+        "audio": {
+          "enabled": false,
+          "file": "",
+          "volume": 100
+        },
+        "cover": "assets/images/punpun.jpg",
+        "trailer": "https://youtube.com"
+      },
+      "release_date": "Inconnue",
+      "score": 9.01,
+      "status": "Finished",
+      "synopsis": "Aucun synopsis disponible.",
+      "title": "Oyasumi Punpun"
+    },
+    {
+      "author": "Kenji Inoue",
+      "chapters": null,
+      "characters": [],
+      "genres": [
+        "Comedie",
+        "Seinen"
+      ],
+      "mal_id": 70345,
+      "media": {
+        "audio": {
+          "enabled": false,
+          "file": "",
+          "volume": 100
+        },
+        "cover": "assets/images/grand_blue.jpg",
+        "trailer": "https://youtube.com"
+      },
+      "release_date": "Inconnue",
+      "score": 9.03,
+      "status": "Publishing",
+      "synopsis": "Aucun synopsis disponible.",
+      "title": "Grand Blue"
+    },
+    {
+      "author": "Yasuhisa Hara",
+      "chapters": null,
+      "characters": [],
+      "genres": [
+        "Historique",
+        "Seinen",
+        "Action"
+      ],
+      "mal_id": 16765,
+      "media": {
+        "audio": {
+          "enabled": false,
+          "file": "",
+          "volume": 100
+        },
+        "cover": "assets/images/kingdom.jpg",
+        "trailer": "youtube.com"
+      },
+      "release_date": "Inconnue",
+      "score": 9.0,
+      "status": "Publishing",
+      "synopsis": "Aucun synopsis disponible.",
+      "title": "Kingdom"
+    },
+    {
+      "author": "Naoki Urasawa",
+      "chapters": 249,
+      "characters": [],
+      "genres": [
+        "Thriller",
+        "Science-Fiction"
+      ],
+      "mal_id": 3,
+      "media": {
+        "audio": {
+          "enabled": false,
+          "file": "",
+          "volume": 100
+        },
+        "cover": "assets/images/20th_century_boys.jpg",
+        "trailer": "youtube.com"
+      },
+      "release_date": "Inconnue",
+      "score": 8.95,
+      "status": "Finished",
+      "synopsis": "Aucun synopsis disponible.",
+      "title": "20th Century Boys"
+    },
+    {
+      "author": "Tooru Fujisawa",
+      "chapters": 208,
+      "characters": [],
+      "genres": [
+        "Comedie",
+        "Shonen"
+      ],
+      "mal_id": 336,
+      "media": {
+        "audio": {
+          "enabled": false,
+          "file": "",
+          "volume": 100
+        },
+        "cover": "assets/images/gto.jpg",
+        "trailer": "youtube.com"
+      },
+      "release_date": "Inconnue",
+      "score": 8.88,
+      "status": "Finished",
+      "synopsis": "Aucun synopsis disponible.",
+      "title": "GTO: Great Teacher Onizuka"
+    },
+    {
+      "author": "Takehiko Inoue",
+      "chapters": null,
+      "characters": [],
+      "genres": [
+        "Sport",
+        "Drame"
+      ],
+      "mal_id": 657,
+      "media": {
+        "audio": {
+          "enabled": false,
+          "file": "",
+          "volume": 100
+        },
+        "cover": "assets/images/real.jpg",
+        "trailer": "youtube.com"
+      },
+      "release_date": "Inconnue",
+      "score": 8.96,
+      "status": "Publishing",
+      "synopsis": "Aucun synopsis disponible.",
+      "title": "Real"
+    },
+    {
+      "author": "Chica Umino",
+      "chapters": null,
+      "characters": [],
+      "genres": [
+        "Drame",
+        "Tranche de vie"
+      ],
+      "mal_id": 1224,
+      "media": {
+        "audio": {
+          "enabled": false,
+          "file": "",
+          "volume": 100
+        },
+        "cover": "assets/images/3gatsu.jpg",
+        "trailer": "youtube.com"
+      },
+      "release_date": "Inconnue",
+      "score": 8.92,
+      "status": "Publishing",
+      "synopsis": "Aucun synopsis disponible.",
+      "title": "3-gatsu no Lion"
+    },
+    {
+      "author": "kishi",
+      "chapters": null,
+      "characters": [],
+      "genres": [
+        "shonen"
+      ],
+      "mal_id": 123,
+      "media": {
+        "audio": {
+          "enabled": true,
+          "file": "",
+          "volume": 100
+        },
+        "cover": "",
+        "trailer": ""
+      },
+      "release_date": "Inconnue",
+      "score": 3.2,
+      "status": "on going",
+      "synopsis": "un gas blans",
+      "title": "Naruto"
+    }
+  ]
+}
